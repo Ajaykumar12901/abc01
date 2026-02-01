@@ -37,3 +37,9 @@ resource "azurerm_resource_group" "test4" {
     location = "eastus"
   
 }
+
+resource "azurerm_resource_group" "test5" {
+    name = "test5"
+    location = "eastus"
+  
+}
